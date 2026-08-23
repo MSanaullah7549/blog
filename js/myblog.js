@@ -11,8 +11,8 @@
       Marker1 = new mappls.Marker({
         map: map,
         position: {
-          "lat": 25.6972,
-          "lng": 85.77885
+          "lat": 24.943606,
+          "lng": 85.228437
         },
         fitbounds: false,
         icon_url: 'https://apis.mapmyindia.com/map_v3/1.png'
